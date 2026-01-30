@@ -1,4 +1,1 @@
-export const test = () => {
-    console.log('hello, rollup')
-    console.log(new Date())
-}
+export { default as MyButton } from './MyButton.vue'

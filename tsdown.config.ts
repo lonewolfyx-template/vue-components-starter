@@ -1,7 +1,7 @@
 import { defineConfig } from 'tsdown'
 
 export default defineConfig({
-    dts: true,
-    clean: true,
-    sourcemap: true,
+    platform: 'neutral',
+    fromVite: true,
+    dts: { vue: true },
 })
